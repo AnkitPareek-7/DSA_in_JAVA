@@ -1,4 +1,4 @@
-public class RotateNeg{
+public class RotateNegativeElements{
 
     public static void printArray(int[] Array){
         System.out.print(" : [");
@@ -20,7 +20,6 @@ public class RotateNeg{
 
         return NegElements;
     }
-    
 
     public static void  RotateNegElements(int[] OriginalArray, int k){
 
