@@ -26,6 +26,5 @@ public static void main(String[] args) {
     System.out.println("Maximum Subarray sum : "+ maxsubarray);
 }
 
-
-// Time Limit Can Exceed when there is huge array siZe. then Kadance Algo comes in handy 
+// Time Limit Can Exceed when there is huge array size. then Kadance Algo comes in handy 
 }
